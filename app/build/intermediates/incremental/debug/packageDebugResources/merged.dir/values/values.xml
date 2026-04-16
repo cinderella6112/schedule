@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="add_schedule">添加日程</string>
+    <string name="add_schedule_title">新增日程</string>
+    <string name="app_name">Smart Schedule</string>
+    <string name="delete_schedule">删除</string>
+    <string name="home_title">智能日程提醒</string>
+    <string name="input_category">类别</string>
+    <string name="input_location">地点</string>
+    <string name="input_notes">备注</string>
+    <string name="input_priority">优先级</string>
+    <string name="input_title">标题</string>
+    <string name="mark_done">标记完成</string>
+    <string name="mark_undone">标记未完成</string>
+    <string name="notification_channel_desc">用于发送日程到点提醒</string>
+    <string name="notification_channel_name">日程提醒</string>
+    <string name="pick_time">选择触发时间</string>
+    <string name="query_schedule">查询日程</string>
+    <string name="query_schedule_title">日程查询</string>
+    <string name="save_schedule">保存日程</string>
+    <string name="save_success">日程已保存</string>
+    <string name="schedule_category">类别：%1$s</string>
+    <string name="schedule_completed">状态：已完成</string>
+    <string name="schedule_empty">当前没有可展示的日程</string>
+    <string name="schedule_location">地点：%1$s</string>
+    <string name="schedule_notes">备注：%1$s</string>
+    <string name="schedule_pending">状态：未完成</string>
+    <string name="schedule_priority">优先级：%1$d</string>
+    <string name="schedule_time">时间：%1$s</string>
+    <string name="selected_time">已选时间：%1$s</string>
+    <string name="status_empty">当前暂无日程</string>
+    <string name="status_template">当前共有 %1$d 条日程</string>
+    <string name="time_not_selected">尚未选择触发时间</string>
+    <string name="time_required">请选择触发时间</string>
+    <string name="title_required">标题不能为空</string>
+</resources>

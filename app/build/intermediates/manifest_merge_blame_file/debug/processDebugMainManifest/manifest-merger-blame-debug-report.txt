@@ -1,0 +1,147 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="com.example.smartschedule"
+4    android:versionCode="1"
+5    android:versionName="1.0" >
+6
+7    <uses-sdk
+8        android:minSdkVersion="24"
+9        android:targetSdkVersion="34" />
+10
+11    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+11-->C:\Users\honor\Desktop\SmartScheduleApp\app\src\main\AndroidManifest.xml:4:5-77
+11-->C:\Users\honor\Desktop\SmartScheduleApp\app\src\main\AndroidManifest.xml:4:22-74
+12
+13    <permission
+13-->[androidx.core:core:1.13.0] C:\Users\honor\.gradle\caches\9.0-milestone-1\transforms\29c806c41d658586662a984311968dca\transformed\core-1.13.0\AndroidManifest.xml:22:5-24:47
+14        android:name="com.example.smartschedule.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+14-->[androidx.core:core:1.13.0] C:\Users\honor\.gradle\caches\9.0-milestone-1\transforms\29c806c41d658586662a984311968dca\transformed\core-1.13.0\AndroidManifest.xml:23:9-81
+15        android:protectionLevel="signature" />
+15-->[androidx.core:core:1.13.0] C:\Users\honor\.gradle\caches\9.0-milestone-1\transforms\29c806c41d658586662a984311968dca\transformed\core-1.13.0\AndroidManifest.xml:24:9-44
+16
+17    <uses-permission android:name="com.example.smartschedule.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" />
+17-->[androidx.core:core:1.13.0] C:\Users\honor\.gradle\caches\9.0-milestone-1\transforms\29c806c41d658586662a984311968dca\transformed\core-1.13.0\AndroidManifest.xml:26:5-97
+17-->[androidx.core:core:1.13.0] C:\Users\honor\.gradle\caches\9.0-milestone-1\transforms\29c806c41d658586662a984311968dca\transformed\core-1.13.0\AndroidManifest.xml:26:22-94
+18
+19    <application
+19-->C:\Users\honor\Desktop\SmartScheduleApp\app\src\main\AndroidManifest.xml:6:5-32:19
+20        android:allowBackup="true"
+20-->C:\Users\honor\Desktop\SmartScheduleApp\app\src\main\AndroidManifest.xml:7:9-35
+21        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+21-->[androidx.core:core:1.13.0] C:\Users\honor\.gradle\caches\9.0-milestone-1\transforms\29c806c41d658586662a984311968dca\transformed\core-1.13.0\AndroidManifest.xml:28:18-86
+22        android:debuggable="true"
+23        android:extractNativeLibs="false"
+24        android:icon="@android:drawable/ic_menu_today"
+24-->C:\Users\honor\Desktop\SmartScheduleApp\app\src\main\AndroidManifest.xml:8:9-55
+25        android:label="@string/app_name"
+25-->C:\Users\honor\Desktop\SmartScheduleApp\app\src\main\AndroidManifest.xml:9:9-41
+26        android:supportsRtl="true"
+26-->C:\Users\honor\Desktop\SmartScheduleApp\app\src\main\AndroidManifest.xml:10:9-35
+27        android:testOnly="true"
+28        android:theme="@style/Theme.AppCompat.Light.NoActionBar" >
+28-->C:\Users\honor\Desktop\SmartScheduleApp\app\src\main\AndroidManifest.xml:11:9-65
+29        <activity
+29-->C:\Users\honor\Desktop\SmartScheduleApp\app\src\main\AndroidManifest.xml:13:9-15:40
+30            android:name="com.example.smartschedule.ui.query.QueryScheduleActivity"
+30-->C:\Users\honor\Desktop\SmartScheduleApp\app\src\main\AndroidManifest.xml:14:13-59
+31            android:exported="false" />
+31-->C:\Users\honor\Desktop\SmartScheduleApp\app\src\main\AndroidManifest.xml:15:13-37
+32        <activity
+32-->C:\Users\honor\Desktop\SmartScheduleApp\app\src\main\AndroidManifest.xml:16:9-18:40
+33            android:name="com.example.smartschedule.ui.add.AddScheduleActivity"
+33-->C:\Users\honor\Desktop\SmartScheduleApp\app\src\main\AndroidManifest.xml:17:13-55
+34            android:exported="false" />
+34-->C:\Users\honor\Desktop\SmartScheduleApp\app\src\main\AndroidManifest.xml:18:13-37
+35        <activity
+35-->C:\Users\honor\Desktop\SmartScheduleApp\app\src\main\AndroidManifest.xml:20:9-27:20
+36            android:name="com.example.smartschedule.ui.main.MainActivity"
+36-->C:\Users\honor\Desktop\SmartScheduleApp\app\src\main\AndroidManifest.xml:21:13-49
+37            android:exported="true" >
+37-->C:\Users\honor\Desktop\SmartScheduleApp\app\src\main\AndroidManifest.xml:22:13-36
+38            <intent-filter>
+38-->C:\Users\honor\Desktop\SmartScheduleApp\app\src\main\AndroidManifest.xml:23:13-26:29
+39                <action android:name="android.intent.action.MAIN" />
+39-->C:\Users\honor\Desktop\SmartScheduleApp\app\src\main\AndroidManifest.xml:24:17-69
+39-->C:\Users\honor\Desktop\SmartScheduleApp\app\src\main\AndroidManifest.xml:24:25-66
+40
+41                <category android:name="android.intent.category.LAUNCHER" />
+41-->C:\Users\honor\Desktop\SmartScheduleApp\app\src\main\AndroidManifest.xml:25:17-77
+41-->C:\Users\honor\Desktop\SmartScheduleApp\app\src\main\AndroidManifest.xml:25:27-74
+42            </intent-filter>
+43        </activity>
+44
+45        <receiver
+45-->C:\Users\honor\Desktop\SmartScheduleApp\app\src\main\AndroidManifest.xml:29:9-31:40
+46            android:name="com.example.smartschedule.reminder.ReminderReceiver"
+46-->C:\Users\honor\Desktop\SmartScheduleApp\app\src\main\AndroidManifest.xml:30:13-54
+47            android:exported="false" />
+47-->C:\Users\honor\Desktop\SmartScheduleApp\app\src\main\AndroidManifest.xml:31:13-37
+48
+49        <provider
+49-->[androidx.emoji2:emoji2:1.3.0] C:\Users\honor\.gradle\caches\9.0-milestone-1\transforms\03ebe4429207e70534b4b7c7a5b4a81f\transformed\emoji2-1.3.0\AndroidManifest.xml:24:9-32:20
+50            android:name="androidx.startup.InitializationProvider"
+50-->[androidx.emoji2:emoji2:1.3.0] C:\Users\honor\.gradle\caches\9.0-milestone-1\transforms\03ebe4429207e70534b4b7c7a5b4a81f\transformed\emoji2-1.3.0\AndroidManifest.xml:25:13-67
+51            android:authorities="com.example.smartschedule.androidx-startup"
+51-->[androidx.emoji2:emoji2:1.3.0] C:\Users\honor\.gradle\caches\9.0-milestone-1\transforms\03ebe4429207e70534b4b7c7a5b4a81f\transformed\emoji2-1.3.0\AndroidManifest.xml:26:13-68
+52            android:exported="false" >
+52-->[androidx.emoji2:emoji2:1.3.0] C:\Users\honor\.gradle\caches\9.0-milestone-1\transforms\03ebe4429207e70534b4b7c7a5b4a81f\transformed\emoji2-1.3.0\AndroidManifest.xml:27:13-37
+53            <meta-data
+53-->[androidx.emoji2:emoji2:1.3.0] C:\Users\honor\.gradle\caches\9.0-milestone-1\transforms\03ebe4429207e70534b4b7c7a5b4a81f\transformed\emoji2-1.3.0\AndroidManifest.xml:29:13-31:52
+54                android:name="androidx.emoji2.text.EmojiCompatInitializer"
+54-->[androidx.emoji2:emoji2:1.3.0] C:\Users\honor\.gradle\caches\9.0-milestone-1\transforms\03ebe4429207e70534b4b7c7a5b4a81f\transformed\emoji2-1.3.0\AndroidManifest.xml:30:17-75
+55                android:value="androidx.startup" />
+55-->[androidx.emoji2:emoji2:1.3.0] C:\Users\honor\.gradle\caches\9.0-milestone-1\transforms\03ebe4429207e70534b4b7c7a5b4a81f\transformed\emoji2-1.3.0\AndroidManifest.xml:31:17-49
+56            <meta-data
+56-->[androidx.lifecycle:lifecycle-process:2.8.4] C:\Users\honor\.gradle\caches\9.0-milestone-1\transforms\665dd8b003d73ca2809e382864098d61\transformed\lifecycle-process-2.8.4\AndroidManifest.xml:29:13-31:52
+57                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
+57-->[androidx.lifecycle:lifecycle-process:2.8.4] C:\Users\honor\.gradle\caches\9.0-milestone-1\transforms\665dd8b003d73ca2809e382864098d61\transformed\lifecycle-process-2.8.4\AndroidManifest.xml:30:17-78
+58                android:value="androidx.startup" />
+58-->[androidx.lifecycle:lifecycle-process:2.8.4] C:\Users\honor\.gradle\caches\9.0-milestone-1\transforms\665dd8b003d73ca2809e382864098d61\transformed\lifecycle-process-2.8.4\AndroidManifest.xml:31:17-49
+59            <meta-data
+59-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\honor\.gradle\caches\9.0-milestone-1\transforms\bdf6be24eae41198e6695dff4f79dca5\transformed\profileinstaller-1.3.1\AndroidManifest.xml:29:13-31:52
+60                android:name="androidx.profileinstaller.ProfileInstallerInitializer"
+60-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\honor\.gradle\caches\9.0-milestone-1\transforms\bdf6be24eae41198e6695dff4f79dca5\transformed\profileinstaller-1.3.1\AndroidManifest.xml:30:17-85
+61                android:value="androidx.startup" />
+61-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\honor\.gradle\caches\9.0-milestone-1\transforms\bdf6be24eae41198e6695dff4f79dca5\transformed\profileinstaller-1.3.1\AndroidManifest.xml:31:17-49
+62        </provider>
+63
+64        <receiver
+64-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\honor\.gradle\caches\9.0-milestone-1\transforms\bdf6be24eae41198e6695dff4f79dca5\transformed\profileinstaller-1.3.1\AndroidManifest.xml:34:9-52:20
+65            android:name="androidx.profileinstaller.ProfileInstallReceiver"
+65-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\honor\.gradle\caches\9.0-milestone-1\transforms\bdf6be24eae41198e6695dff4f79dca5\transformed\profileinstaller-1.3.1\AndroidManifest.xml:35:13-76
+66            android:directBootAware="false"
+66-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\honor\.gradle\caches\9.0-milestone-1\transforms\bdf6be24eae41198e6695dff4f79dca5\transformed\profileinstaller-1.3.1\AndroidManifest.xml:36:13-44
+67            android:enabled="true"
+67-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\honor\.gradle\caches\9.0-milestone-1\transforms\bdf6be24eae41198e6695dff4f79dca5\transformed\profileinstaller-1.3.1\AndroidManifest.xml:37:13-35
+68            android:exported="true"
+68-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\honor\.gradle\caches\9.0-milestone-1\transforms\bdf6be24eae41198e6695dff4f79dca5\transformed\profileinstaller-1.3.1\AndroidManifest.xml:38:13-36
+69            android:permission="android.permission.DUMP" >
+69-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\honor\.gradle\caches\9.0-milestone-1\transforms\bdf6be24eae41198e6695dff4f79dca5\transformed\profileinstaller-1.3.1\AndroidManifest.xml:39:13-57
+70            <intent-filter>
+70-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\honor\.gradle\caches\9.0-milestone-1\transforms\bdf6be24eae41198e6695dff4f79dca5\transformed\profileinstaller-1.3.1\AndroidManifest.xml:40:13-42:29
+71                <action android:name="androidx.profileinstaller.action.INSTALL_PROFILE" />
+71-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\honor\.gradle\caches\9.0-milestone-1\transforms\bdf6be24eae41198e6695dff4f79dca5\transformed\profileinstaller-1.3.1\AndroidManifest.xml:41:17-91
+71-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\honor\.gradle\caches\9.0-milestone-1\transforms\bdf6be24eae41198e6695dff4f79dca5\transformed\profileinstaller-1.3.1\AndroidManifest.xml:41:25-88
+72            </intent-filter>
+73            <intent-filter>
+73-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\honor\.gradle\caches\9.0-milestone-1\transforms\bdf6be24eae41198e6695dff4f79dca5\transformed\profileinstaller-1.3.1\AndroidManifest.xml:43:13-45:29
+74                <action android:name="androidx.profileinstaller.action.SKIP_FILE" />
+74-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\honor\.gradle\caches\9.0-milestone-1\transforms\bdf6be24eae41198e6695dff4f79dca5\transformed\profileinstaller-1.3.1\AndroidManifest.xml:44:17-85
+74-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\honor\.gradle\caches\9.0-milestone-1\transforms\bdf6be24eae41198e6695dff4f79dca5\transformed\profileinstaller-1.3.1\AndroidManifest.xml:44:25-82
+75            </intent-filter>
+76            <intent-filter>
+76-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\honor\.gradle\caches\9.0-milestone-1\transforms\bdf6be24eae41198e6695dff4f79dca5\transformed\profileinstaller-1.3.1\AndroidManifest.xml:46:13-48:29
+77                <action android:name="androidx.profileinstaller.action.SAVE_PROFILE" />
+77-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\honor\.gradle\caches\9.0-milestone-1\transforms\bdf6be24eae41198e6695dff4f79dca5\transformed\profileinstaller-1.3.1\AndroidManifest.xml:47:17-88
+77-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\honor\.gradle\caches\9.0-milestone-1\transforms\bdf6be24eae41198e6695dff4f79dca5\transformed\profileinstaller-1.3.1\AndroidManifest.xml:47:25-85
+78            </intent-filter>
+79            <intent-filter>
+79-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\honor\.gradle\caches\9.0-milestone-1\transforms\bdf6be24eae41198e6695dff4f79dca5\transformed\profileinstaller-1.3.1\AndroidManifest.xml:49:13-51:29
+80                <action android:name="androidx.profileinstaller.action.BENCHMARK_OPERATION" />
+80-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\honor\.gradle\caches\9.0-milestone-1\transforms\bdf6be24eae41198e6695dff4f79dca5\transformed\profileinstaller-1.3.1\AndroidManifest.xml:50:17-95
+80-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\honor\.gradle\caches\9.0-milestone-1\transforms\bdf6be24eae41198e6695dff4f79dca5\transformed\profileinstaller-1.3.1\AndroidManifest.xml:50:25-92
+81            </intent-filter>
+82        </receiver>
+83    </application>
+84
+85</manifest>

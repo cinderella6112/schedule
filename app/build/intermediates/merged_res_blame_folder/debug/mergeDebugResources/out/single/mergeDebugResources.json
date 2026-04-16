@@ -1,0 +1,22 @@
+[
+    {
+        "merged": "com.example.smartschedule.app-debug-32:/layout_activity_main.xml.flat",
+        "source": "com.example.smartschedule.app-main-34:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.example.smartschedule.app-debug-32:/layout_activity_query_schedule.xml.flat",
+        "source": "com.example.smartschedule.app-main-34:/layout/activity_query_schedule.xml"
+    },
+    {
+        "merged": "com.example.smartschedule.app-debug-32:/layout_activity_add_schedule.xml.flat",
+        "source": "com.example.smartschedule.app-main-34:/layout/activity_add_schedule.xml"
+    },
+    {
+        "merged": "com.example.smartschedule.app-debug-32:/layout_item_schedule.xml.flat",
+        "source": "com.example.smartschedule.app-main-34:/layout/item_schedule.xml"
+    },
+    {
+        "merged": "C:\\Users\\honor\\.gradle\\daemon\\9.0-milestone-1\\com.example.smartschedule.app-debug-32:\\layout_activity_main.xml.flat",
+        "source": "C:\\Users\\honor\\.gradle\\daemon\\9.0-milestone-1\\com.example.smartschedule.app-main-34:\\layout\\activity_main.xml"
+    }
+]
